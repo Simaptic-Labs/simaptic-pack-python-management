@@ -24,10 +24,6 @@ min_language_version: '2.6'
 comments:
   - Thanks to @passingthehash for bringing this up.
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Keytab
     description: Keytab file to create.
     required: true

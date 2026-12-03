@@ -25,10 +25,6 @@ comments:
     to the AlmondRocks Github project for more details.
   - 'Repo: https://github.com/Cx01N/AlmondRocks/'
 options:
-  - name: Agent
-    description: Agent to run the AROX relay on
-    required: true
-    value: ''
   - name: server
     description: FQDN/IPv4 and port of the AROX server (e.g. 1.2.3.4:443 or hax0r.com:443)
     required: true

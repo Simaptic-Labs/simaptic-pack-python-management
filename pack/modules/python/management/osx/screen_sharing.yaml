@@ -25,10 +25,6 @@ min_language_version: '2.6'
 comments:
   - https://www.unix-ninja.com/p/Enabling_macOS_screen_sharing_VNC_via_command_line
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Password
     description: User password for sudo.
     required: true

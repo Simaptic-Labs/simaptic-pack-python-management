@@ -29,10 +29,6 @@ comments:
   - comment
   - https://github.com/secretsquirrel/osx_mach_stuff/blob/master/inject.c
 options:
-  - name: Agent
-    description: Agent to run the module on
-    required: true
-    value: ''
   - name: PID
     description: Process ID
     required: true
