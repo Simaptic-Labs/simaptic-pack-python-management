@@ -1,4 +1,4 @@
-# empire-pack-python-management
+# simaptic-pack-python-management
 
 Python management and code execution modules
 
