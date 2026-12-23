@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-python-management` are documented here, in
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.1]
+
+### Fixed
+
+- All custom-generate modules had `from empire` imports, causing `ModuleNotFoundError` at startup. Renamed to `from simaptic`.
+
 ## [1.0.0]
 
 ### Added
